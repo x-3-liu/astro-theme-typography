@@ -37,7 +37,7 @@
     "@iconify-json/mdi": "^1.2.3",
     "@types/markdown-it": "^14.1.2",
     "@types/node": "^22.13.14",
-    "@types/sanitize-html": "^2.13.0",
+    "@types/sanitize-html": "^2.15.0",
     "@unocss/eslint-plugin": "66.1.0-beta.7",
     "@unocss/preset-attributify": "66.1.0-beta.7",
     "@unocss/reset": "66.1.0-beta.7",
