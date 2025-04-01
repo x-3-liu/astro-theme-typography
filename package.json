@@ -57,7 +57,7 @@
     "prettier-plugin-astro": "^0.14.1",
     "sanitize-html": "^2.15.0",
     "simple-git-hooks": "^2.12.1",
-    "unocss": "66.1.0-beta.7",
+    "unocss": "66.1.0-beta.8",
     "unocss-preset-theme": "^0.14.1"
   },
   "simple-git-hooks": {
